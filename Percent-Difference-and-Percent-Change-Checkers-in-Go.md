@@ -1,6 +1,7 @@
 ## **Introduction**
 
 go-difference-check is a Go package that provides functions to get the percent difference and percent change between two values.
+
 ![image](https://github.com/sydneyshile/go-difference-check/assets/26018290/76c8dab1-1c08-4505-9cd2-a255a42e2dfc)
 
 (An image of Gopher, the Go's mascot) 
@@ -16,6 +17,11 @@ All projects created with the Go programming language can use the functions prov
 Run `go get github.com/sydneyshile/go-difference-check` to download the package for your Go project. Add the package name to the import list of your program. 
 
 ### **Command Line Interface tool**
-There exists a command line application for accessing the functions. Please refer to https://github.com/automoto/diff-check repository for installation and usage guide.   
+There exists a command line application for accessing the functions. Please refer to https://github.com/automoto/diff-check repository for installation and usage guide.  
+
+Demo
+
+
+
 
 
