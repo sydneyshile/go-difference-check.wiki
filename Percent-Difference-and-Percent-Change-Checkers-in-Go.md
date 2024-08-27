@@ -14,10 +14,9 @@ The functions are essential for comparing two related values. Here are some scen
 
   $\frac{newValue - oldValue}{oldValue} \times 100$
 
-
 **Percent difference**
 
-- Percent difference is useful when we want to detect anomaly, such as laptops. We use the average prices of two laptops as a reference value. We can get the average price by adding two prices and dividing by 2. Firstly, we subtract one price from another. Then, we divide that difference by the average value. Finally, we multiply the result by 100. We will ignore the minus sign in front of negative values because we are not referencing either price, so the price has not increased or decreased. The formula is: 
+- Percent difference is useful when we want to detect anomalies. We use the average value of two data points as a reference value. We can get the average value by adding two values and dividing by 2. Firstly, we subtract one value from another. Then, we divide that difference by the average value. Finally, we multiply the result by 100. We will ignore the minus sign in front of negative values because we are not referencing either value, so the resulting value has not increased or decreased. The formula is: 
 
   $\left|\frac{newValue-oldValue}{averageValue}\right| \times 100$   
 
