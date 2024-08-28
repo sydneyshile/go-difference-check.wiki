@@ -30,6 +30,21 @@ Run `go get github.com/sydneyshile/go-difference-check` to download the package 
 We have built a command line application to use the functions. Please refer to https://github.com/automoto/diff-check repository for installation and usage guide.  
 
 ## **Demo**
+We use the command line application to calculate percent change and percent difference. The image below shows the usage of the command line application to calculate percent change:
+
+![Screenshot 2024-08-28 12 18 47 PM](https://github.com/user-attachments/assets/90773c88-f2aa-4c3d-8343-e826ed091336)
+
+For the first argument, we use the `-1` or `-first` flag followed by the first number to compare. 
+
+For the second argument, we use the `-2` or `-second` flag followed by the second number to compare.
+
+We can specify precision with the `-dp` or `-decimal-places` flag followed by a number ranging from 0 to 4. Any precision that is outside the range is not supported. If not specified, the default precision is 2. 
+
+The default calculation type is the percent difference. To calculate percent change, we use the `-t` or `-type` flag followed by `change`.
+
+The image below shows the usage of the command line application to calculate the percent difference:
+  
+![Screenshot 2024-08-28 12 50 53 PM](https://github.com/user-attachments/assets/519cd654-cdc6-4c50-9e9d-759a38177397)
 
 
 
