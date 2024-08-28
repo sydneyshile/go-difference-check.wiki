@@ -16,11 +16,11 @@ The functions are essential for comparing two related values. Here are some scen
 
 **Percent difference**
 
-- Percent difference is useful when we want to detect anomalies. We use the average value of two data points as a reference value. We can get the average value by adding two values and dividing by 2. Firstly, we subtract one value from another. Then, we divide that difference by the average value. Finally, we multiply the result by 100. We will ignore the minus sign in front of negative values because we are not referencing either value, so the resulting value has not increased or decreased. The formula is: 
+- Percent difference is useful when we want to detect anomalies. We use the average value of two data points as a reference value. Firstly, we can get the average value by adding two values and dividing by 2. We subtract one value from another. Then, we divide that difference by the average value. Finally, we multiply the result by 100. We will ignore the minus sign in front of negative values because we are not referencing either value, so the resulting value is not an increment or decrement. The formula is: 
 
   $\left|\frac{newValue-oldValue}{averageValue}\right| \times 100$   
 
-## **How to use this package**
+## **Package Installation**
 ### **Download package**
 All projects created with the Go programming language can use the functions provided by this package for development purposes.
 Run `go get github.com/sydneyshile/go-difference-check` to download the package for your Go project. Add the package name to the import list of your program. 
@@ -28,7 +28,7 @@ Run `go get github.com/sydneyshile/go-difference-check` to download the package 
 ### **Command Line Interface tool**
 There exists a command line application for accessing the functions. Please refer to https://github.com/automoto/diff-check repository for installation and usage guide.  
 
-Demo
+## **Demo**
 
 
 
