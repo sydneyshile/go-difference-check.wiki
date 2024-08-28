@@ -20,13 +20,14 @@ The functions are essential for comparing two related values. Here are some scen
 
   $\left|\frac{newValue-oldValue}{averageValue}\right| \times 100$   
 
+
 ## **Package Installation**
 ### **Download package**
 All projects created with the Go programming language can use the functions provided by this package for development purposes.
 Run `go get github.com/sydneyshile/go-difference-check` to download the package for your Go project. Add the package name to the import list of your program. 
 
 ### **Command Line Interface tool**
-There exists a command line application for accessing the functions. Please refer to https://github.com/automoto/diff-check repository for installation and usage guide.  
+We have built a command line application to use the functions. Please refer to https://github.com/automoto/diff-check repository for installation and usage guide.  
 
 ## **Demo**
 
